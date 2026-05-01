@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Telegram - JAI CLUB VIP SHOT</title>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1328511345794960');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1328511345794960&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #333;
+        }
+
+        .card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 380px;
+            width: 90%;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin: 10px 0;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .subs-container {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .features {
+            text-align: center;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: block;
+            background: #28a745;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.03);
+            background: #218838;
+        }
+
+        .footer-text { margin-top: 20px; font-size: 12px; color: #999; }
+        .footer-links { margin-top: 5px; font-size: 12px; color: #999; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://i.ibb.co/jPgjJGLM/x.jpg" alt="Profile" class="profile-img" onerror="this.src='https://via.placeholder.com/100'">
+        
+        <h1>~ 𝐉𝐀𝐈 𝐂𝐔𝐋𝐁 𝐕𝐈𝐏 𝐒𝐇𝐎𝐓..!! <span style="color:#1DA1F2;">✔️</span></h1>
+        
+        <div class="subs-container">
+            <span id="sub-count">78,127</span> Subscribers
+        </div>
+
+        <div class="features">
+            🔥 Daily Profit Signals & Winning Tips<br>
+            ⚠️ Limited Seats - Join Fast<br>
+            👤 <span id="joined-today">2700</span> people joined today
+        </div>
+
+        <a href="https://t.me/+gYrW7QTEdFYyYTBl" class="btn">
+            👉 JOIN TELEGRAM NOW 🚀
+        </a>
+
+        <div class="footer-text">Join now and start earning today</div>
+        <div class="footer-links">Privacy • Terms • Yaman Singh Rana</div>
+    </div>
+
+    <script>
+        // Subscriber increment logic
+        let count = 78127;
+        let todayCount = 2700;
+
+        function updateCounts() {
+            // Randomly add 1 to 3 subscribers every few seconds
+            let addition = Math.floor(Math.random() * 3) + 1;
+            count += addition;
+            todayCount += addition;
+            
+            document.getElementById('sub-count').innerText = count.toLocaleString();
+            document.getElementById('joined-today').innerText = todayCount.toLocaleString();
+            
+            // Repeat every 3 to 7 seconds
+            setTimeout(updateCounts, Math.floor(Math.random() * 4000) + 3000);
+        }
+
+        updateCounts();
+    </script>
+
+</body>
+</html>
